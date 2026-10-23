@@ -1,0 +1,23 @@
+Wrote 400 prologues to data/synchronic/prologues.csv
+Wrote 400 epilogues to data/synchronic/epilogues.csv
+Wrote 400 books to data/synchronic/books_by_genre_p_e.csv
+
+                      books  authors  centuries  prologue_words_median  epilogue_words_median
+genre                                                                                        
+Poesia                  100      100          9                    444                    245
+Narrativa               100       57          9                    430                    275
+Trattati                100      100          9                    422                    292
+Letteratura teatrale    100       32          8                    432                    230
+
+Books per century and genre:
+genre        Letteratura teatrale  Narrativa  Poesia  Trattati
+century_key                                                   
+200                             0          5       6         3
+300                             1         12      17         5
+400                            10         20      18        16
+500                            25         21      19        22
+600                             9          4      13         8
+700                            47          1       5        11
+800                             6         28      17        21
+900                             1          7       4        12
+__unknown__                     1          2       1         2

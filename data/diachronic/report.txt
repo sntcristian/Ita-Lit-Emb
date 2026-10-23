@@ -1,0 +1,49 @@
+Eligible books per genre and period:
+                      300-400  500-600  700-800
+genre                                          
+Poesia                    132      138       67
+Narrativa                  37       24       32
+Trattati                   61      145       86
+Letteratura teatrale       27       43       68 
+
+=== Period 300-400: 27 books per genre, 1020 chunks -> ../data/diachronic_5_10/chunks_300_400.csv
+                      books  authors  chunks
+genre                                       
+Poesia                   27       27     265
+Narrativa                27       17     259
+Trattati                 27       22     258
+Letteratura teatrale     27        5     238
+century_key           300  400
+genre                         
+Letteratura teatrale    1   26
+Narrativa              11   16
+Poesia                 13   14
+Trattati               10   17
+
+=== Period 500-600: 24 books per genre, 960 chunks -> ../data/diachronic_10/chunks_500_600.csv
+                      books  authors  chunks
+genre                                       
+Poesia                   24       24     240
+Narrativa                24       22     240
+Trattati                 24       24     240
+Letteratura teatrale     24       14     240
+century_key           500  600
+genre                         
+Letteratura teatrale   19    5
+Narrativa              20    4
+Poesia                 12   12
+Trattati               16    8 
+
+=== Period 700-800: 32 books per genre, 1280 chunks -> ../data/diachronic_10/chunks_700_800.csv
+                      books  authors  chunks
+genre                                       
+Poesia                   32       23     320
+Narrativa                32       13     320
+Trattati                 32       32     320
+Letteratura teatrale     32       12     320
+century_key           700  800
+genre                         
+Letteratura teatrale   27    5
+Narrativa               1   31
+Poesia                 11   21
+Trattati               10   22 

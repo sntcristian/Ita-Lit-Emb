@@ -1,0 +1,369 @@
+filename,title,author,languages,genre,dewey,century,num_tokens,n_chunks
+bibit001380.xml,L' amorose rime,"Borra, Luigi",ita,Poesia,"851.3 - POESIA ITALIANA, 1492-1542",500,25381,28
+bibit000663.xml,Poesie varie,"Prati, Giovanni",ita; lat,Poesia,,800,30204,31
+bibit001002.xml,Tutte le opere,"Medici, Lorenzo de'",ita; lat,Poesia,"851.2 - POESIA ITALIANA, 1375-1492",400,103407,108
+bibit000524.xml,Rime degli Arcadi,,ita; lat,Poesia,,700,173611,179
+bibit000213.xml,Le opere,"Alighieri, Dante",ita,Poesia,,200,52856,54
+bibit000776.xml,Rime lugubri,"Marino, Giovambattista",ita,Poesia,,600,13369,14
+bibit000325.xml,Rime,"Dondi dall'Orologio, Giovanni",ita; lat,Poesia,851.1 - Poesia italiana fino al 1375.,300,11126,12
+bibit001525.xml,Poesie,"Pascoli, Giovanni",ita; gre,Poesia,,900,38659,39
+bibit001315.xml,Alle signore Principesse di Ferrara,"Tasso, Torquato",ita,Poesia,,,20127,21
+bibit001086.xml,Opere poetiche,"Cortese, Giulio Cesare",ita,Poesia,,600851.3 - POESIA ITALIANA. 1492-1542,62896,65
+bibit000695.xml,Poesie e tragedie,"Manzoni, Alessandro",ita,Poesia,,800,9868,10
+bibit000553.xml,Orlando Furioso,"Ariosto, Ludovico",ita; lat,Poesia,,500,464957,566
+bibit000409.xml,Tutte le opere di P. Metastasio,"Metastasio, Pietro",ita,Poesia,,700,25159,25
+bibit000380.xml,"Opere volgari : Amorum libri, Pastorale, Lettere","Boiardo, Matteo Maria",ita,Poesia,858 - Scritti miscellanei italiani,400,20167,21
+bibit001585.xml,Rime,"Cavalcanti, Guido",ita; lat,Poesia,851.1 - Poesia italiana fino al 1375,200,17630,19
+bibit000557.xml,Le poesie,"Campanella, Tommaso",ita; lat,Poesia,"851.5 - Poesia italiana del periodo della decadenza, 1585-1748",600,101145,103
+bibit001342.xml,Rime,"Beccari, Antonio",ita; lat,Poesia,"851.1 - POESIA ITALIANA, PRIMO PERIODO FINO AL 1375",300,65296,68
+bibit000117.xml,Tutte le poesie,"Gozzano, Guido",ita; lat; fre,Poesia,851.9 - POESIA ITALIANA. 1900-,900,17733,18
+bibit001421.xml,Egloghe miste,"Baldi, Bernardino",ita,Poesia,"851.4 - POESIA ITALIANA, 1542-1585",500,76824,79
+bibit001641.xml,Soneti e canzone,"Braccesi, Alessandro",ita,Poesia,,400,30775,32
+bibit000036.xml,Opere,"Berchet, Giovanni",ita; fre,Poesia,,800,41347,43
+bibit001062.xml,Poesie,"Monti, Vincenzo",ita,Poesia,"851.6 - Poesia italiana. Periodo del rinnovamento, 1748-1814.",700,8839,10
+bibit000272.xml,Ode,"Fontanella, Girolamo",ita,Poesia,"851.5 - Poesia italiana del periodo della decadenza, 1585-1748",600,109410,111
+bibit000238.xml,Le Rime,Guittone d'Arezzo,ita,Poesia,858 - Scritti miscellanei italiani,200,113965,117
+bibit001257.xml,Opera omnia,"Petrarca, Francesco",ita,Poesia,,300,27449,29
+bibit000244.xml,Erotemi di economia,"Pantaleoni, Maffeo",ita; lat; fre; eng,Poesia,,900,10871,12
+bibit000429.xml,Libro nuovo chiamato linguaccio,"Alessandri, Caio Baldassarre Olimpo degli da Sassoferrato",ita; lat,Poesia,,500,23461,24
+bibit001393.xml,Rime inedite o rare,"Giambullari, Bernardo",ita,Poesia,,400,31065,32
+bibit001105.xml,Tutte le opere,"Leopardi, Giacomo",ita; lat,Poesia,,800,9134,10
+bibit000102.xml,Tutte le poesie...,"Parini, Giuseppe",ita; lat,Poesia,851.6 - POESIA ITALIANA. 1748-1814,700,35501,36
+bibit000364.xml,Poesie,"Preti, Girolamo",ita,Poesia,"851.5 - Poesia italiana del periodo della decadenza, 1585-1748",600,65137,67
+bibit000044.xml,Tutte le opere,"Boccaccio, Giovanni",ita,Poesia,,300,14626,15
+bibit000349.xml,Sonetti,Rustico di Filippo,ita,Poesia,851.1 - POESIA ITALIANA. ORIGINI-1375,200,12156,13
+bibit001653.xml,Opere,"Fregoso, Antonio Fileremo",ita,Poesia,,500,57882,59
+bibit001361.xml,Rime,"Tinucci, Niccolo",ita; lat,Poesia,851.2 - POESIA ITALIANA. 1375-1492,400,11123,12
+bibit001228.xml,Saggio su la Rivoluzione,"Pisacane, Carlo, 1818-1857",ita; lat; fre,Poesia,,800,179876,186
+bibit000784.xml,Opere,"Vico, Giambattista",ita,Poesia,195 - Filosofia occidentale moderna. Italia,600,31795,34
+bibit001436.xml,L' acerba / Francesco Stabili (Cecco D'Ascoli) ; ridotta a miglior lezione e per la prima volta interpretata col sussidio di tutte le opere dell'autore e delle loro fonti dal Prof. Dott. Achille Crespi,Cecco d'Ascoli,ita; lat,Poesia,"851.1 - POESIA ITALIANA, ORIGINI-1375",300,69417,70
+bibit000014.xml,Tragedie,"Alfieri, Vittorio",ita,Poesia,852.6 - Letteratura drammatica italiana. 1748-1814.,700,25977,27
+bibit000640.xml,Laude,Iacopone da Todi,ita; lat,Poesia,,200,109744,111
+bibit000744.xml,"Le metamorfosi di Ouidio, ridotte da Giouanni Andrea dell'Anguillara in ottaua rima ... Di nuouo dal proprio auttore riuedute, e corrette; con le annotationi di M. Gioseppe Horologgi","Ovidius Naso, Publius",ita,Poesia,,500,669031,681
+bibit001124.xml,Opere minori,"Pulci, Luigi",ita; fre,Poesia,851.2 - Poesia italiana. 1375-1492.,400,22052,23
+bibit000187.xml,Le opere,"Foscolo, Ugo",ita; lat,Poesia,"851.6 - Poesia italiana. Periodo del rinnovamento, 1748-1814.",800,19852,21
+bibit000760.xml,Canzoniere,"Petrarca, francesco",ita; fre,Poesia,851.1 - POESIA ITALIANA. ORIGINI-1375,300,117924,121
+bibit001357.xml,Sonetti e madrigali e altre rime dalle raccolte giovanili,"Errico, Scipione",ita,Poesia,"851.5 - Poesia italiana del periodo della decadenza, 1585-1748.",600,30908,32
+bibit000122.xml,Opere dell'abate Melchiorre Cesarotti padovano,"Cesarotti, Melchiorre",ita,Poesia,,700,233429,236
+bibit000201.xml,Poesie,Giacomo da Lentini,ita,Poesia,,200,14332,15
+bibit001324.xml,Rime di Pietro Barignano,"Vecchio, M.G.",ita,Poesia,,500,32581,34
+bibit001147.xml,Rime,"Tebaldeo, Antonio",ita; lat,Poesia,,400,245052,249
+bibit000226.xml,Opere,"Giusti, Giuseppe",ita; lat; fre; eng,Poesia,"851.7 - Poesia italiana, 1814-1859",800,116580,118
+bibit000742.xml,Il libro delle rime,"Sacchetti, Franco",ita; lat,Poesia,851.2 - Poesia italiana. 1375-1492.,300,144601,147
+bibit000898.xml,Opere poetiche / Giulio Cesare Cortese ; in appendice: La tiorba a taccone de Felippo Sgruttendio de Scafato,Felippo Sgruttendio de Scafato,ita,Poesia,851.3 - POESIA ITALIANA. 1492-1542,600,71013,72
+bibit001489.xml,Prose e poesie campestri,"Pindemonte, Ippolito",ita,Poesia,853.6 - NARRATIVA ITALIANA. 1748-1814,700,20460,21
+bibit000859.xml,"Le rime di Tullia d'Aragona, cortigiana del secolo 16.",Tullia d'Aragona,ita,Poesia,,500,53061,55
+bibit000874.xml,Il Canzoniere,"Conti, Giusto de'",ita; lat,Poesia,,400,67264,69
+bibit001325.xml,Tutte le poesie,"Carducci, Giosue",ita; lat,Poesia,851.8 - POESIA ITALIANA. 1859-1900,800,56848,58
+bibit000798.xml,Il Canzoniere di Nicolo de Rossi,"Rossi, Niccolo de'",ita; lat,Poesia,"851.1 - POESIA ITALIANA, PRIMO PERIODO FINO AL 1375",300,100522,103
+bibit000842.xml,Scintille poetiche,"Lubrano, Giacomo",ita; lat,Poesia,851.5 - POESIA ITALIANA. 1585-1748,600,32782,33
+bibit001584.xml,L' egloga e i poemetti di Luigi Tansillo : secondo la genuina lezione dei codici e delle prime stampe,"Tansillo, Luigi",ita,Poesia,,500,88447,91
+bibit000002.xml,Rime e versioni poetiche,"Alberti, Leon Battista",ita; lat,Poesia,851.2 - POESIA ITALIANA. 1375-1492,400,17899,19
+bibit001356.xml,Opere complete,"Betteloni, Vittorio",ita; lat,Poesia,,800,21733,23
+bibit000728.xml,Le Rime,"Angiolieri, Cecco",ita,Poesia,851.1 - Poesia italiana fino al 1375.,300,24304,25
+bibit000242.xml,Leporeambi,"Leporeo, Ludovico",ita,Poesia,"851.5 - Poesia italiana del periodo della decadenza, 1585-1748.",600,64203,65
+bibit000084.xml,Rime,"Pignatelli, Ascanio",ita; lat,Poesia,"851.4 - POESIA ITALIANA, 1542-1585",500,44093,48
+bibit001691.xml,Il canzoniere,"Sforza, Alessandro",ita,Poesia,851.2 - POESIA ITALIANA. 1375-1492,400,90921,94
+bibit000500.xml,Poesie,"Porta, Carlo",ita; lat; fre; spa,Poesia,"851.7 - POESIA ITALIANA, 1814-1859",800,153941,157
+bibit000507.xml,Opere,"Niccolo, da Verona",ita; lat,Poesia,,300,16895,18
+bibit001613.xml,La secchia rapita,"Tassoni, Alessandro",ita,Poesia,"851.5 - Poesia italiana del periodo della decadenza, 1585-1748",600,101464,105
+bibit001659.xml,Opere volgari,"Valenziano , Luca",ita,Poesia,851.3 - POESIA ITALIANA. 1492-1542,500,68328,69
+bibit001620.xml,Le rime di Serafino de' Ciminelli dall'Aquila,Serafino Aquilano,ita; lat,Poesia,,400,73494,74
+bibit000725.xml,Rime di Simone Serdini da Siena detto Il Saviozzo,"Serdini, Simone",ita; lat; fre,Poesia,851.2 - POESIA ITALIANA. 1375-1492,300,98468,100
+bibit000141.xml,Poesie edite e inedite,"Corazzini, Sergio",ita; fra; lat,Poesia,"851.91 - POESIA ITALIANA, 1900-2000",800,43667,45
+bibit001093.xml,Moro per amore,"Stradella, Alessandro",ita,Poesia,,600,16004,17
+bibit000656.xml,Versi e prose,"Alamanni, Luigi",ita,Poesia,"851.4 - POESIA ITALIANA, 1542-1585",500,84122,91
+bibit000680.xml,Opere complete,"Pico della Mirandola, Giovanni",ita,Poesia,,400,12690,13
+bibit000033.xml,I sonetti,"Belli, Giuseppe Giachino",ita; lat; eng,Poesia,"851.7 - Poesia italiana, 1814-1859",800,580296,582
+bibit000453.xml,Studj romanzi,Ernesto Monaci,ita,Poesia,,300,55067,57
+bibit001251.xml,Ragguagli di Parnaso e scritti minori,"Boccalini, Traiano",ita; lat; spa,Poesia,,600,651827,731
+bibit001570.xml,Rime,"Saletti, C.",ita,Poesia,,500,14017,15
+bibit000592.xml,Rime di Filenio Gallo,"Gallo, Filenio",ita; lat,Poesia,851.2 - POESIA ITALIANA. 1375-1492,400,157238,160
+bibit001258.xml,"Poesie : Tavolozza, Penombre, Fiabe e leggende, Trasparenze","Praga, Emilio",ita,Poesia,851.8 - POESIA ITALIANA. 1859-1900,800,113613,115
+bibit000978.xml,Rime,"Malatesta, Malatesta",ita,Poesia,851.2 - POESIA ITALIANA. 1375-1492,300,27757,29
+bibit000637.xml,Le rime di Benedetto Gareth detto il Chariteo : secondo le due stampe originali,Cariteo,ita,Poesia,,500,77704,79
+bibit000257.xml,Versi d'amore,"Mantelli di Canobio, Giovanni de",ita; lat,Poesia,"851.2 - POESIA ITALIANA, 1375-1492",400,90862,92
+bibit000698.xml,Poesie e prose,"Tommaseo, Niccolo",ita,Poesia,858 - Scritti miscellanei italiani,800,44437,45
+bibit001469.xml,Rime,"Rota, Berardino",ita; lat,Poesia,"851.4 - POESIA ITALIANA, 1542-1585",500,56280,58
+bibit000236.xml,El sommo della condizione di Vinegia,"Guidi, Iacopo d'Albizzotto",ita; lat,Poesia,"851.2 - POESIA ITALIANA, 1375-1492",400,70610,72
+bibit000513.xml,Rime,"Nannini, Remigio",ita; lat,Poesia,"851.4 - POESIA ITALIANA, 1542-1585",500,41301,45
+bibit000599.xml,Rime,"Meglio, Giovan Matteo di",ita,Poesia,851.2 - POESIA ITALIANA. 1375-1492,400,15614,16
+bibit000278.xml,Rime,"Sandoval De Castro, Diego",ita,Poesia,,500,24568,26
+bibit000379.xml,Sonetti inediti raccolti ed ordinati da Michele Messina,Burchiello,ita,Poesia,,400,13320,14
+bibit000683.xml,Rime,"Tasso, Bernardo",ita,Poesia,,500,18526,20
+bibit000198.xml,Tutte le opere,"Leopardi, Giacomo",ita,Narrativa,858.708 - Scritti miscellanei italiani del 19. secolo in prosa.,800,12013,14
+bibit001700.xml,Lo cunto de li cunti overo Lo trattenemiento de peccerille,"Basile, Giovan Battista",ita; lat,Narrativa,,600,55571,57
+bibit000161.xml,Il trecentonovelle,"Sacchetti, Franco",ita; lat,Narrativa,853.2 - NARRATIVA ITALIANA. 1375-1492,300,399159,411
+bibit000966.xml,Gli amori pastorali di Dafni e di Cloe,"Caro, Annibale",ita,Narrativa,853.3 - NARRATIVA ITALIANA. 1492-1542,500,70823,74
+bibit000171.xml,Navigatio sancti Brendani,,ita; lat,Narrativa,922 - BIOGRAFIA. RELIGIOSI,400,55389,58
+bibit001187.xml,Il romanzo arturiano di Rustichello da Pisa,Rustichello da Pisa,ita; fre,Narrativa,841.1 - Poesia francese fino al 1400,200,244660,246
+bibit000726.xml,"Opere : romanzi, prose, novelle, saggi","Tozzi, Federigo",ita; lat; eng,Narrativa,853.912 - Narrativa italiana. 1900-1945.,900,64833,65
+bibit000511.xml,Processi verbali,"De Roberto, Federico",ita; lat; fre,Narrativa,,,77868,78
+bibit000080.xml,I romanzi,"Verri, Alessandro",ita,Narrativa,853.6 - NARRATIVA ITALIANA. 1748-1814,700,102251,105
+bibit000537.xml,Fosca,"Tarchetti , Iginio Ugo",ita; lat,Narrativa,"853.91 - NARRATIVA ITALIANA, 1900-2000",800,130868,132
+bibit000235.xml,La civil conversazione,"Guazzo, Stefano",ita; lat,Narrativa,858.408 - Miscellanea italiana in prosa. 1542-1585,500,345037,355
+bibit000039.xml,Tutte le opere,"Boccaccio, Giovanni",ita; lat,Narrativa,,300,64424,68
+bibit001358.xml,Facezie,"Bracciolini, Poggio",lat; ita,Narrativa,"878.0402 - Scritti miscellanei latini. Periodo moderno, 1350-. Citazioni, aneddoti, epigrammi",400,78251,79
+bibit000143.xml,Le sottilissime astuzie di Bertoldo ; Le piacevoli e ridicole simplicita di Bertoldino ; Col Dialogus Salomonis et Marcolphi e il suo primo volgarizzamento a stampa,"Croce, Giulio Cesare",ita,Narrativa,853.5 - NARRATIVA ITALIANA. 1585-1748,600,45207,48
+bibit000520.xml,Vita nova,"Alighieri, Dante",ita; lat,Narrativa,"851.1 - POESIA ITALIANA, ORIGINI-1375",200,38858,40
+bibit001569.xml,Opera omnia,"Svevo, Italo",ita; lat; fre; ger; eng; spa,Narrativa,"850.9 - LETTERATURA ITALIANA. STORIA, DESCRIZIONE, STUDI CRITICI",900,319171,320
+bibit001516.xml,Opere in volgare,"Caracciolo, Roberto",ita,Narrativa,,,182209,186
+bibit000484.xml,I promessi sposi,"Manzoni, Alessandro",ita,Narrativa,,800,497289,510
+bibit000394.xml,L'Isole piu famose del mondo,"Porcacchi , Tommaso",ita; grc,Narrativa,,500,147588,154
+bibit001389.xml,La tradizione del catalogo delle donne illustri,"Longo, Paola Maria",ita; lat,Narrativa,,400,124805,130
+bibit001628.xml,Colloquio spirituale,Simone da Cascina,ita; lat,Narrativa,248 - RELIGIONE PERSONALE,300,136003,140
+bibit001208.xml,Le librerie ambulanti,"Chilovi, Desiderio",eng; ita; fra; lat; ger,Narrativa,,900,20860,22
+bibit000912.xml,Posilecheata,"Sarnelli, Pompeo",ita; lat; spa,Narrativa,853.5 - NARRATIVA ITALIANA. 1585-1748,600,85693,90
+bibit001623.xml,Senso ; Storielle vane,"Boito, Camillo",ita; lat; fre; grc,Narrativa,853.8 - Narrativa italiana. 1859-1900,800,135141,137
+bibit000854.xml,Opere volgari,"Alberti, Leon Battista",ita,Narrativa,,500,11001,12
+bibit000736.xml,Facezie e dialogo de la partita soa,"Carbone, Ludovico",ita,Narrativa,858.2 - SCRITTI MISCELLANEI ITALIANI. 1375-1492,400,9048,10
+bibit000151.xml,Le sottilissime astuzie di Bertoldo ; Le piacevoli e ridicole simplicita di Bertoldino ; Col Dialogus Salomonis et Marcolphi e il suo primo volgarizzamento a stampa,"Croce , Giulio Cesare",ita,Narrativa,853.5 - NARRATIVA ITALIANA. 1585-1748,600,39978,42
+bibit001218.xml,Tutte le novelle,"Verga, Giovanni",ita,Narrativa,853.8 - NARRATIVA ITALIANA. 1859-1900,800,17170,18
+bibit001493.xml,Ferrara e la corte estense nella seconda meta del secolo decimosesto : I discorsi di Annibale Romei,"Romei, Annibale",ita,Narrativa,,500,207947,222
+bibit001619.xml,Tutte le opere,"Medici, Lorenzo de'",ita; lat,Narrativa,"851.2 - POESIA ITALIANA, 1375-1492",400,16244,17
+bibit000826.xml,Ricordi,"Guicciardini, Francesco",ita; lat,Narrativa,858.3 - Scritti miscellanei italiani nell'eta di Leone X,500,36175,38
+bibit001225.xml,Opere,"Tommaseo, Niccolo",ita; lat,Narrativa,,800,108594,111
+bibit001701.xml,Il novellino,"Masuccio, Salernitano",ita,Narrativa,,400,285967,305
+bibit001508.xml,Cuore,"De Amicis, Edmondo",ita; lat; spa,Narrativa,,800,188812,192
+bibit001286.xml,La Leonora ragionamento sopra la uera bellezza di M. Giuseppe Betussi.,"Di Paola, Teresa",ita,Narrativa,,500,35255,36
+bibit000917.xml,Le porretane,"Arienti, Giovanni Sabadino degli",ita,Narrativa,,400,279239,294
+bibit001238.xml,Confessioni d'un Italiano,"Nievo, Ippolito",ita; lat; fre; eng,Narrativa,,800,747641,758
+bibit000119.xml,Oeuvres completes,"Bruno, Giordano",ita; lat,Narrativa,,500,42745,45
+bibit000184.xml,Piccolo mondo moderno,"Fogazzaro, Antonio",ita,Narrativa,,800,208975,213
+bibit000183.xml,Le novelle,"Firenzuola, Agnolo",ita; lat,Narrativa,853.3 - NARRATIVA ITALIANA. 1492-1542,500,96429,102
+bibit000652.xml,Lo cunto de li cunti,"Basile, Giambattista",ita,Narrativa,,500,307064,319
+bibit001627.xml,Edizione nazionale delle opere di Ugo Foscolo,"Foscolo, Ugo",ita,Narrativa,858.6 - MISCELLANEA ITALIANA. 1748-1814,800,108547,111
+bibit001247.xml,Prose,"Tasso, Torquato",ita; Lat,Narrativa,"851.4 - POESIA ITALIANA, 1542-1585",500,52944,55
+bibit000139.xml,Le avventure di Pinocchio : storia di un burattino,"Collodi, Carlo",ita,Narrativa,808.899R - LETTERATURA PER RAGAZZI,800,92582,94
+bibit001203.xml,L' ore di ricreazione,"Guicciardini, Lodovico",ita; lat,Narrativa,858.4 - Scritti miscellanei italiani. 1542-1585.,500,191437,195
+bibit000170.xml,Tutte le opere,"Machiavelli, Niccolo",ita,Narrativa,858.3 - MISCELLANEA ITALIANA. 1492-1542,500,15869,16
+bibit001664.xml,Ragionamento e Dialogo,"Aretino, Pietro",ita; lat; spa,Narrativa,,500,163217,170
+bibit000884.xml,I drammi e le poesie italiane e latine / Marc'Antonio Epicuro ; aggiuntovi L'amore prigioniero di Mario Di Leo,"Di Leo, Mario",ita,Narrativa,858 - Scritti miscellanei italiani,500,30519,32
+bibit001323.xml,Navigazioni e viaggi,"Ramusio, Giovan Battista",ita; lat,Narrativa,,500,4413848,4580
+bibit001254.xml,Il Raverta : dialogo nel quale si ragiona d'amore e degli effetti suoi,"Sonzogni, Gabriele",ita; pro,Narrativa,,500,115166,118
+bibit000055.xml,Il Novellino,,ita,Narrativa,853.1 - NARRATIVA ITALIANA. ORIGINI-1375,200,60180,62
+bibit000043.xml,Tutte le opere,"Boccaccio, Giovanni",ita,Narrativa,,300,130373,134
+bibit000087.xml,Opera omnia,"Svevo, Italo",ita; fre; lat,Narrativa,"850.9 - LETTERATURA ITALIANA. STORIA, DESCRIZIONE, STUDI CRITICI",900,152714,154
+bibit000910.xml,"Opere : romanzi, prose, novelle, saggi","Tozzi, Federigo",ita,Narrativa,853.912 - Narrativa italiana. 1900-1945,900,109637,111
+bibit000625.xml,Opere volgari,"Alberti, Leon Battista",ita,Narrativa,,400,18021,19
+bibit001640.xml,Facezie e dialogo de la partita soa,"Carbone, Ludovico",ita,Narrativa,858.2 - SCRITTI MISCELLANEI ITALIANI. 1375-1492,400,22962,24
+bibit000666.xml,Tutte le opere,"Manzoni, Alessandro",ita; lat; ger; gre; spa,Narrativa,"853.7 - NARRATIVA ITALIANA, 1814-1859",800,495351,506
+bibit000569.xml,Una peccatrice ; Storia di una capinera ; Eva ; Tigre reale,"Verga, Giovanni",ita,Narrativa,853.8 - NARRATIVA ITALIANA. 1859-1900,800,70979,72
+bibit000329.xml,Tutte le opere,"Leopardi, Giacomo",ita,Narrativa,,800,10755,11
+bibit001373.xml,Daniele Cortis,"Fogazzaro, Antonio",ita,Narrativa,853.8 - Narrativa italiana. 1859-1900,800,219775,221
+bibit001477.xml,Ragionamento : Dialogo,"Aretino, Pietro",ita; lat; spa,Narrativa,,500,109657,116
+bibit001283.xml,"Testi pistoiesi della fine del Dugento e dei primi del Trecento : con introduzione linguistica, glossario e indici onomastici",,ita; lat,Narrativa,457.52 - VARIANTI REGIONALI DELL'ITALIANO A PISTOIA,200,143696,146
+bibit000267.xml,Tutte le opere,"Boccaccio, Giovanni",ita; lat,Narrativa,,300,574272,622
+bibit000566.xml,Opera omnia,"Svevo, Italo",ita; lat,Narrativa,858.91 - MISCELLANEA ITALIANA. SEC. 20.,900,37704,38
+bibit001571.xml,"Opere : romanzi, prose, novelle, saggi","Tozzi, Federigo",ita; lat,Narrativa,853.912 - Narrativa italiana. 1900-1945,900,101210,101
+bibit000536.xml,Opere volgari,"Alberti, Leon Battista",ita; lat,Narrativa,,400,62919,64
+bibit001594.xml,Tutte le novelle,"Verga, Giovanni",ita; lat,Narrativa,853.8 - NARRATIVA ITALIANA. 1859-1900,800,60145,62
+bibit001222.xml,I promessi sposi,"Manzoni, Alessandro",ita; lat,Narrativa,853.7 - Narrativa italiana. 1814-1859.,800,78713,82
+bibit001452.xml,I fioretti di San Francesco,,ita,Narrativa,,300,86508,90
+bibit001155.xml,Opere volgari,"Alberti, Leon Battista",ita; lat,Narrativa,,400,18725,20
+bibit000402.xml,Una peccatrice ; Storia di una capinera ; Eva ; Tigre reale,"Verga, Giovanni",ita; fre,Narrativa,853.8 - NARRATIVA ITALIANA. 1859-1900,800,65623,67
+bibit000431.xml,I promessi sposi,"Manzoni, Alessandro",ita; lat; fre,Narrativa,853.7 - Narrativa italiana. 1814-1859,800,489665,508
+bibit000123.xml,Opera omnia,"Svevo, Italo",ita; fre; eng; lat,Narrativa,"850.9 - LETTERATURA ITALIANA. STORIA, DESCRIZIONE, STUDI CRITICI",800,258042,259
+bibit000373.xml,"Bibbia istoriata padovana della fine del Trecento : Pentateuco, Giosue, Ruth",,ita; lat,Narrativa,096 - MINIATURA,300,151660,156
+bibit000517.xml,Opere volgari,"Alberti, Leon Battista",ita; lat,Narrativa,,400,41453,43
+bibit001123.xml,Tutte le novelle,"Verga, Giovanni",ita,Narrativa,853.8 - NARRATIVA ITALIANA. 1859-1900,800,84367,86
+bibit000362.xml,Il libro di messer Tristano : Tristano veneto,,ita; fre,Narrativa,,300,529279,542
+bibit001259.xml,Tutte le novelle,"Verga, Giovanni",ita; lat; fre; gre,Narrativa,853.8 - NARRATIVA ITALIANA. 1859-1900,800,60733,63
+bibit000286.xml,Mercanti scrittori : ricordi nella Firenze tra Medioevo e Rinascimento / Paolo da Certaldo ... [et al.],,ita; lat,Narrativa,"858.10308 - SCRITTI MISCELLANEI ITALIANI. ORIGINI-1375. DIARI, GIORNALI, RIMINISCENZE RACCOLTE",300,141815,148
+bibit001610.xml,"I grandi romanzi : I Malavoglia, Mastro-don Gesualdo","Verga, Giovanni",ita; lat; gre,Narrativa,"853.8 - NARRATIVA ITALIANA, 1859-1899",800,253853,255
+bibit000976.xml,Esopo veneto,,ita; lat,Narrativa,858.108 - SCRITTI MISCELLANEI ITALIANI. ORIGINI-1375. SCRITTI IN PROSA,300,52926,54
+bibit001345.xml,Tutte le novelle,"Verga, Giovanni",ita; lat; fre,Narrativa,853.8 - NARRATIVA ITALIANA. 1859-1900,800,67138,68
+bibit000030.xml,La novella del grasso legnaiuolo,,ita,Narrativa,"853.2 - NARRATIVA ITALIANA DEL PERIODO UMANISTICO, 1375-1492",400,29385,30
+bibit000621.xml,Tutte le novelle,"Verga, Giovanni",ita; lat; fre; spa,Narrativa,853.8 - NARRATIVA ITALIANA. 1859-1900,800,83036,84
+bibit001248.xml,Mercanti scrittori : ricordi nella Firenze tra Medioevo e Rinascimento / Paolo da Certaldo ... [et al.],,ita; lat,Narrativa,"858.10308 - SCRITTI MISCELLANEI ITALIANI. ORIGINI-1375. DIARI, GIORNALI, RIMINISCENZE RACCOLTE",400,53597,55
+bibit000092.xml,Tutte le novelle,"Verga, Giovanni",ita; lat; fre,Narrativa,853.8 - NARRATIVA ITALIANA. 1859-1900,800,65743,67
+bibit001133.xml,Navigatio sancti Brendani,,ita; lat,Narrativa,922 - BIOGRAFIA. RELIGIOSI,400,63617,66
+bibit001161.xml,Tutte le novelle,"Verga, Giovanni",ita; lat,Narrativa,853.8 - NARRATIVA ITALIANA. 1859-1900,800,62945,64
+bibit000156.xml,"Opere di Baldassare Castiglione, Giovanni Della Casa, Benvenuto Cellini",,ita; lat,Narrativa,853.3 - NARRATIVA ITALIANA. 1492-1542,500,11910,13
+bibit001233.xml,"I grandi romanzi : I Malavoglia, Mastro-don Gesualdo","Verga, Giovanni",ita,Narrativa,"853.8 - NARRATIVA ITALIANA, 1859-1899",800,193810,201
+bibit000972.xml,Tutte le novelle,"Verga, Giovanni",ita; lat; fre,Narrativa,853.8 - NARRATIVA ITALIANA. 1859-1900,800,98489,100
+bibit000804.xml,Eros ; Il marito di Elena : romanzi.,"Verga, Giovanni",ita,Narrativa,,800,123268,125
+bibit000145.xml,La disputa sull'eccellenza delle armi e delle lettere nel Rinascimento,"Turchetta, Fulvia",ita,Trattati,,500,19507,21
+bibit000516.xml,Scritti editi e inediti di Giuseppe Mazzini : edizione diretta dall'autore,"Mazzini, Giuseppe",ita; lat; fre,Trattati,,800,49959,52
+bibit001308.xml,La dottrina delle due etiche di H. Spencer e la morale come scienza,"Juvalta, Erminio",ita; lat; fre; ger; eng,Trattati,,900,52021,55
+bibit000215.xml,Il codice sul volo degli uccelli nella Biblioteca reale di Torino,Leonardo da Vinci,ita,Trattati,,400,19959,21
+bibit001702.xml,La Repubblica d'Evandria e altri dialoghi politici,"Zuccolo, Ludovico",ita; lat,Trattati,,600,20135,21
+bibit001171.xml,Opera omnia,"Petrarca, Francesco",ita; lat,Trattati,,300,153579,156
+bibit000155.xml,Pisa illustrata nelle arti del disegno,"Da Morrona, Alessandro",ita; lat; fre,Trattati,,700,241539,248
+bibit001596.xml,Fiore di rettorica,"Giamboni, Bono",ita; gre,Trattati,808.0451 - Retorica in italiano,200,85494,88
+bibit000276.xml,Dell'ufficio del bibliotecario : appunti,"Amenduni, Giuseppe",spa; ita; fra; lat,Trattati,,,11719,13
+bibit000487.xml,Dialoghi,"Tasso, Torquato",ita; lat,Trattati,853.4 - Letteratura narrativa italiana. 1542-1585,500,26406,28
+bibit001018.xml,Cerco un libro...,"Chilovi, Desiderio",ita; lat; fre; ger; eng; tur,Trattati,,900,15945,17
+bibit001488.xml,Scritti linguistici e letterari,"Manzoni, Alessandro",ita,Trattati,,800,55501,57
+bibit001263.xml,Opere di Giordano Bruno e di Tommaso Campanella,,ita; lat,Trattati,195 - FILOSOFIA OCCIDENTALE MODERNA. ITALIA,600,29039,30
+bibit000622.xml,Il manoscritto H,"Leonardo, da Vinci",ita,Trattati,,400,15165,16
+bibit000018.xml,Opere minori,"Alighieri, Dante",ita; fra; lat; occ,Trattati,"851.1 - POESIA ITALIANA, PRIMO PERIODO FINO AL 1375",300,26963,28
+bibit000873.xml,Gramatica ragionata della lingua Italiana,"Soave, Francesco",ita; lat; fre; grc,Trattati,,700,114379,118
+bibit000514.xml,Il Milione veneto : ms. CM 211 della Biblioteca civica di Padova,"Polo, Marco",ita,Trattati,"950.2 - STORIA GENERALE DELL'ASIA ORIENTE ESTREMO ORIENTE. IMPERI MONGOLO E TARTARO, 1162-1480",200,119159,120
+bibit001109.xml,"Socialismo e scienza positiva : (Darwin, Spencer, Marx)","Ferri, Enrico",ita; lat; fra; ger; eng; grc,Trattati,,,66868,70
+bibit001495.xml,Opere di Benedetto Varchi ora per la prima volta raccolte con un discorso di A. Racheli intorno alla filologia del secolo 16. e alla vita e agli scritti dell'A. ; aggiuntevi le lettere di Gio. Battista Busini sopra l'assedio di Firenze,"Varchi, Benedetto",ita; lat; grc,Trattati,,500,70623,74
+bibit000064.xml,Studii di bibliografia analitica : tomo primo che contiene tre studii con dieci tavole.,"Manzoni, Giacomo",ita; lat; fra; eng,Trattati,,800,20246,21
+bibit000188.xml,Dialogo sopra i due massimi sistemi,"Galilei, Galileo",ita; lat,Trattati,520 - ASTRONOMIA,600,383940,413
+bibit000983.xml,Problemi italiani : le biblioteche una crisi secolare,"Barberi, Francesco",ita; lat; fre; ger; eng,Trattati,,900,19751,21
+bibit000989.xml,Libreto de tutte le cosse che se magnano : un'opera di dietetica del sec. 15.,"Savonarola, Michele",ita,Trattati,641.1 - SCIENZA DELL'ALIMENTAZIONE,400,111287,113
+bibit001385.xml,Teatrali contese,"Pagano, Francesco Mario",ita; lat,Trattati,,700,38049,39
+bibit000022.xml,Lettere sull'arte,"Aretino, Pietro",ita; lat,Trattati,,500,425245,438
+bibit001487.xml,"Lezioni, articoli di critica e di polemica : 1809 -1811","Foscolo, Ugo",ita,Trattati,,800,46448,49
+bibit001649.xml,3: La morale dei positivisti ; Relativita della logica umana ; La coscienza vecchia e le idee nuove ; Empirismo e scienza.,"Ardigò, Roberto",ita; lat; fre; eng; grc,Trattati,,900,232716,238
+bibit000839.xml,Politici e moralisti del Seicento,"Croce, Benedetto",ita; lat,Trattati,,600,12601,13
+bibit001543.xml,Scritti politici e morali,"Alfieri, Vittorio",ita; lat,Trattati,,700,75771,79
+bibit000003.xml,Opere volgari,"Alberti, Leon Battista",ita; lat,Trattati,,400,9273,10
+bibit000300.xml,Il gentilhuomo del Mutio iustinopolitano. In questo volume distinto in tre dialoghi si tratta la materia della nobilta: e si mostra quante ne siano le maniere: qual sia la uera: onde ella habbia hauuto origine: come si acquisti come si conserui; e come si perda. ... Con la tauola delle cose notabili,"Muzio, Girolamo",ita,Trattati,,500,160780,163
+bibit000644.xml,Opere edite ed inedite di Carlo Cattaneo.,"Cattaneo, Carlo",ita; lat; fre; grc,Trattati,,800,62733,64
+bibit000265.xml,L' intelligenza della folla,"Sighele, Scipio",ita; lat; fre; eng,Trattati,,900,110049,114
+bibit000891.xml,Il ritratto del privato politico cristiano,"Malvezzi, Virgilio",ita,Trattati,,600,46923,48
+bibit000182.xml,El libro dell'amore,"Ficino, Marsilio",ita; lat; gre,Trattati,,400,99614,102
+bibit000433.xml,Poesie minori e prose,"Parini, Giuseppe",ita,Trattati,,700,11708,12
+bibit000752.xml,"Della institutione di tutta la vita dell'huomo nato nobile, et in citta libera. libri diece in lingua toscana, doue et peripateticamente, e platonicamente, intorno alle cose dell'etica, e iconomica, e parte della politica, e raccolta la somma di quanto principalmente puo concorrere alla perfetta, e felice uita di quello.","Piccolomini, Alessandro",ita,Trattati,,500,347864,371
+bibit001588.xml,"Della scienza bibliografica, dei requisiti di un bibliotecario, di sue attribuzioni e doveri tanto nella parte scientifica che nella pratica","Faccio, Domenico",eng; ita; fra; lat,Trattati,,800,48706,51
+bibit000836.xml,La previsione dei fatti sociali,"Limentani, Ludovico",ita; lat; fre; ger; eng; grc,Trattati,,900,240518,256
+bibit000538.xml,"La libreria de' Volpi, e la stamperia cominiana illustrate con utili e curiose annotazioni. ... Opera di don Gaetano Volpi","Volpi, Gaetano Cristoforo",ita; lat; fre,Trattati,,700,41539,43
+bibit001205.xml,Verita della profezia,"Savonarola, Girolamo",ita,Trattati,231.7 - Dio. Rapporto con l'esperienza umana.,400,61495,63
+bibit001337.xml,"I capitani del signor Giouanni Bottero [|] benese, abbate di Santo Michele della Chiusa ... Con alcuni discorsi curiosi.","Botero, Giovanni",ita,Trattati,,600,8972,10
+bibit001107.xml,Opere,"Guicciardini, Francesco",ita; lat,Trattati,,500,31430,33
+bibit000467.xml,I conservatori e l'evoluzione naturale dei partiti politici in Italia/ considerazioni di Stefano Jacini.,"Jacini, Stefano",ita; lat; eng,Trattati,,800,83505,88
+bibit000636.xml,I postulati della scienza positiva ed il diritto penale,"Calderoni, Mario",ita; lat; fre; ger; eng; grc,Trattati,,900,85150,87
+bibit000307.xml,Trattato di architettura,Filarete,ita; lat; gre,Trattati,720 - ARCHITETTURA,400,479970,507
+bibit000559.xml,Opere,"Verri, Pietro",ita; lat,Trattati,,700,46865,49
+bibit001546.xml,Della dissimulazione onesta,"Accetto, Torquato",ita; lat; gre,Trattati,858.5 - Scritti miscellanei italiani. 1585-1748.,600,18361,20
+bibit001565.xml,Tutte le opere,"Machiavelli, Niccolo",ita; lat; fre; oci; ger; eng,Trattati,858.3 - MISCELLANEA ITALIANA. 1492-1542,500,9790,11
+bibit001598.xml,Tutte le opere,Leopardi Giacomo,ita,Trattati,,800,296424,303
+bibit000855.xml,Cos'e il Modernismo?,"Prezzolini, Giuseppe",ita; lat; fre; eng,Trattati,"273.9 - CONTROVERSIE DOTTRINALI ED ERESIE NELLA STORIA DELLA CHIESA, 19. SECOLO",900,91876,95
+bibit001439.xml,Prudentissimi et gravi documenti circa l'elettion della moglie,"Bocci, Eliana",ita,Trattati,,400,63434,65
+bibit001083.xml,Opere,"Vico, Giambattista",ita; lat; fre; gre; spa; egy; syr,Trattati,195 - Filosofia occidentale moderna. Italia,700,352125,378
+bibit000199.xml,Relazione della China,"Magalotti, Lorenzo",ita; lat; chi,Trattati,915.1 - GEOGRAFIA. CINA,600,28086,30
+bibit000719.xml,Ragionamento di Luca Contile sopra la proprietà delle imprese con le particolari de gli Academici Affidati et con le interpretationi et croniche.,"Bianco, Simonetta",ita; lat; spa,Trattati,,500,150058,156
+bibit001046.xml,Della costruzione e del regolamento di una pubblica universale biblioteca con la pianta dimostrativa trattato di Leopoldo Della Santa .,"Della Santa, Leopoldo",ita,Trattati,,800,34686,38
+bibit001066.xml,Il materialismo storico e la sociologia generale : prelezione al corso di sociologia generale dell'anno 1902-1903 nell'Universita di Genova,"Asturaro, Alfonso",ita; lat; ger; eng; gre,Trattati,,900,88995,93
+bibit001697.xml,Descrizione delle pitture e sculture della citta di Ferrara,"Brisighella, Carlo",ita; lat,Trattati,,700,113569,115
+bibit000193.xml,"Il Vescouo pratico ouero Discorsi familiari nell'ore oziose de giorni canicolari dell'anno 1674. Di Gio. Battista De Luca sopra le cose spettanti al buon gouerno delle Chiese, et all'officio de vescoui, e degli altri prelati ecclesiastici,contenute negli argomenti registrati nell'annesso indice. Con vn discorso dell'istesso autore nel fine, sopra la difesa della lingua italiana tirato nel giorno dell'apertura della Porta Santa del corrente Giubileo vniuersale del 1675","De Luca, Giovanni Battista",ita,Trattati,,600,28642,31
+bibit001331.xml,Le osservationi grammaticali e poetiche della lingua italiana,"San Martino, Matteo",ita; lat,Trattati,,500,126324,132
+bibit000410.xml,Tutte le opere,"Leopardi, Giacomo",ita; lat,Trattati,,800,9199,10
+bibit001082.xml,Il bibliotecario diretto nel formare classare e continuare una pubblica biblioteca / dal P. Paolo Paciaudi nella sua memoria intorno la R. Biblioteca parmense,"Paciaudi, Paolo Maria",ita; lat; fra; grc,Trattati,,700,45770,47
+bibit000130.xml,Trattati di poetica e retorica del Cinquecento,"Capriano, Giovan Pietro",ita; lat,Trattati,808.009031 - RETORICA E RACCOLTE,500,31377,35
+bibit000218.xml,Della monarchia rappresentativa in Italia : saggi politici ; Della politica nella presente civilta : abbozzi,"Balbo, Cesare",ita; lat; fre; ger; eng; spa,Trattati,"945.08 - Storia d'Italia, 1796-1900",800,316525,328
+bibit000718.xml,Le immagini degli dei di Vincenzo Cartari,"Cartari, Vincenzo",ita; lat; gre,Trattati,292.13 - MITOLOGIA,500,267661,283
+bibit000806.xml,L' animo della folla : Appunti di psicologia collettiva,"Rossi, Pasquale",ita; lat; fre; eng; gre; indic; san,Trattati,,800,181700,189
+bibit000050.xml,Oeuvres completes,"Bruno, Giordano",ita; lat; frm,Trattati,,500,95369,97
+bibit001005.xml,Filosofia della rivoluzione,"Ferrari, Giuseppe",ita; lat; fre; ger; eng; grc,Trattati,,800,423304,434
+bibit000034.xml,Prose e rime,"Bembo, Pietro",ita,Trattati,858.3 - MISCELLANEA ITALIANA. 1492-1542,500,142361,149
+bibit001474.xml,Dissertazione sopra lo stato presente della lingua italiana,"Cesari, Antonio",ita; lat,Trattati,,800,56128,58
+bibit001008.xml,Silvio Antoniano: per un'Educatione christiana dei figliuoli,"Guadagnoli, Roberto",ita,Trattati,,500,354947,386
+bibit000730.xml,Scritti sulla questione della lingua,"Ascoli, Graziadio Isaia",ita; lat; fre; ger; deu,Trattati,450.9 - LINGUA ITALIANA. STORIA,800,31825,35
+bibit000149.xml,Trattati di poetica e retorica del Cinquecento,"Del Bene, Giulio",ita,Trattati,808.009031 - RETORICA E RACCOLTE,500,22124,24
+bibit001462.xml,Stato e Chiesa,"Minghetti, Marco",ita; lat; fre; ger; eng; gre,Trattati,322.1 - Relazioni dello Stato con le Collettivita religiose,800,187025,193
+bibit000424.xml,Tutte le opere,"Ariosto, Ludovico",ita; lat,Trattati,,500,9567,10
+bibit000578.xml,Del rinnovamento civile d'Italia,"Gioberti, Vincenzo",ita; lat; fre; eng; spa,Trattati,,800,846329,866
+bibit000135.xml,Il Libro del Cortegiano,"Castiglione, Baldassar",ita; lat; grc; spa,Trattati,,500,243977,277
+bibit000175.xml,I partiti anarchici in Italia,"Bonghi, Ruggiero",ita; lat; fre; eng,Trattati,,800,51466,54
+bibit001081.xml,Opere di Agnolo Firenzuola,"Firenzuola, Agnolo",ita,Trattati,"853.9 - NARRATIVA ITALIANA, 1900-",500,50035,54
+bibit001136.xml,Opere di Giandomenico Romagnosi Carlo Cattaneo Giuseppe Ferrari .,"Romagnosi, Gian Domenico",ita; lat,Trattati,,800,27148,29
+bibit000727.xml,Opere,"Giannotti, Donato",ita; lat,Trattati,320.1 - STATO,500,117003,120
+bibit001204.xml,Del modo di ordinare una pubblica biblioteca,"Salvioni, Agostino",ita; lat; gre,Trattati,,800,12622,13
+bibit000240.xml,Dialoghi d'amore,Leone Ebreo,ita,Trattati,,500,300583,314
+bibit000923.xml,La redazione manoscritta del Libro de natura de amore di Mario Equicola,"Ricci, Laura",ita; lat; gre,Trattati,177.7 - ETICA DELLE RELAZIONI SOCIALI. AMORE,500,204370,209
+bibit000745.xml,"Rime et prose del sig. Antonio Minturno, nuouamente mandate in luce...","Minturno, Antonio",ita,Trattati,,500,56544,58
+bibit000037.xml,Trattati di poetica e retorica del Cinquecento,"Pino, Bernardino",ita; lat,Trattati,808.009031 - RETORICA E RACCOLTE,500,15143,16
+bibit001648.xml,F. Cattani da Diacceto. I tre libri d'amore con un Panegirico all'amore.,"Nanni, Eliana",ita,Trattati,,500,46865,49
+bibit000224.xml,Dialogo dell'imprese militari e amorose,"Giovio, Paolo",ita; lat; fre; ger; gre; spa,Trattati,858.4 - MISCELLANEA ITALIANA. 1542-1585,500,49168,53
+bibit001201.xml,Dialogo de la bella creanza de le donne,"Elviretti, Daniela",ita,Trattati,,500,46972,58
+bibit000318.xml,Regole della lingua fiorentina,"Giambullari, Pier Francesco",ita; lat; eng; gre,Trattati,455 - LINGUA ITALIANA. SISTEMA STRUTTURALE (GRAMMATICA),500,149991,152
+bibit000619.xml,"Galateo, overo De' costumi","Della Casa, Giovanni",ita; lat,Trattati,858.408 - SCRITTI MISCELLANEI ITALIANI. 1542-1585. Scritti in prosa,500,48471,51
+bibit000415.xml,Regole grammaticali della volgar lingua,"Fortunio, Giovanni Francesco",ita; lat,Trattati,,500,64217,69
+bibit000834.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,,700,25178,26
+bibit001117.xml,Teatro del Cinquecento,,ita,Letteratura teatrale,852.05120804 - LETTERATURA DRAMMATICA ITALIANA. TRAGEDIA. RACCOLTE. 1542-1585,500,48762,50
+bibit000455.xml,Opere,"Foscolo, Ugo",ita; lat,Letteratura teatrale,858.6 - MISCELLANEA ITALIANA. 1748-1814,800,32243,33
+bibit000501.xml,"Storie di eroine pisane : modelli narrativi, discorso storico, tradizioni popolari : col maggio Paola da Buti, di L. Cosci ed i bruscelli La battaglia di Marti e La discesa dei barbari, di S. Soldani","Franceschini, Facrizio",ita,Letteratura teatrale,398.22094555 - RACCONTI E LEGGENDE DI PERSONE LEGGENDARIE O MITOLOGICHE. Pisa (prov.),900,13703,14
+bibit000070.xml,Poesie approvate,"Guidi, Alessandro",ita,Letteratura teatrale,851.5 - POESIA ITALIANA. 1585-1748,600,16421,17
+bibit000233.xml,Tutte le opere di Ludovico Ariosto,"Ariosto, Ludovico",ita,Letteratura teatrale,,,38326,39
+bibit000370.xml,Tutte le opere,"Medici, Lorenzo de'",ita,Letteratura teatrale,"851.2 - POESIA ITALIANA, 1375-1492",400,18799,19
+bibit000388.xml,Tutte le opere di P. Metastasio,"Metastasio, Pietro",ita,Letteratura teatrale,,700,24019,24
+bibit001104.xml,Opere di Torquato Tasso,"Tasso, Torquato",ita,Letteratura teatrale,851 - POESIA ITALIANA,500,18192,19
+bibit000397.xml,Tutte le opere,"Leopardi, Giacomo",ita,Letteratura teatrale,858.7 - MISCELLANEA ITALIANA. 1814-1859,800,13908,14
+bibit000987.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,44379,45
+bibit000181.xml,Tutte le opere,"Machiavelli, Niccolo",ita,Letteratura teatrale,858.3 - MISCELLANEA ITALIANA. 1492-1542,500,29353,30
+bibit000612.xml,Prime edizioni e abbozzi : serie seconda,"Manzoni, Alessandro",ita,Letteratura teatrale,,800,33760,35
+bibit000185.xml,Opere,"Foscolo , Ugo",ita,Letteratura teatrale,,700,25516,26
+bibit000001.xml,Tragedia di Antigone,"Alamanni, Luigi",ita,Letteratura teatrale,852.3 - Letteratura drammatica italiana. 1492-1542.,500,25991,27
+bibit000052.xml,Opere,"Monti, Vincenzo",ita,Letteratura teatrale,"851.6 - POESIA ITALIANA, 1748-1814",700,34549,35
+bibit000675.xml,Egle satira di m. Giouan Battista Giraldi Cinthio da Ferrara,"Giraldi, Giambattista",ita,Letteratura teatrale,,500,36209,43
+bibit000802.xml,I drammi e le poesie italiane e latine ; aggiuntovi L'amore prigioniero di Mario Di Leo,"Epicuro, Marcantonio",ita,Letteratura teatrale,858 - Scritti miscellanei italiani,500,24481,25
+bibit001541.xml,Teatrali contese,"Pagano, Francesco Mario",ita; lat; fr,Letteratura teatrale,,700,37563,39
+bibit000722.xml,Opere,"Guarini, Battista",ita; lat,Letteratura teatrale,,500,86410,87
+bibit001537.xml,Di Fedra il cieco furor : passione e potere nella tragedia del Settecento : il Crispo di Annibale Marchese,"Marchese, Annibale",ita,Letteratura teatrale,,700,37715,39
+bibit000311.xml,La Merope,"Torelli, Pomponio",ita,Letteratura teatrale,"852.5 - LETTERATURA DRAMMATICA ITALIANA, 1585-1748",500,40030,41
+bibit000389.xml,Tullia,"Martelli, Lodovico",ita,Letteratura teatrale,852.3 - Letteratura drammatica italiana.1492-1542,500,35213,36
+bibit001040.xml,Cleopatra tragedia,"Giraldi, Giovanni Battista",ita,Letteratura teatrale,,500,46682,48
+bibit000461.xml,"Favole / [scritti di] Agostino Beccari, Alberto Lollio, Agostino Argenti","Beccari, Agostino",ita,Letteratura teatrale,852.052308 - LETTERATURA DRAMMATICA ITALIANA. Commedia. Raccolte,500,46474,48
+bibit000416.xml,La tragedia classica dalle origini al Maffei,,ita,Letteratura teatrale,,600,41345,42
+bibit000764.xml,Edippo: tragedia inedita,"Foscolo, Ugo",ita,Letteratura teatrale,,800,21017,22
+bibit000015.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814.,700,23810,24
+bibit001353.xml,Opere,"Metastasio, Pietro",ita,Letteratura teatrale,858.5 - MISCELLANEA ITALIANA. 1585-1748,700,26940,27
+bibit001280.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,52240,52
+bibit000812.xml,Teatrali contese,"Pagano, Francesco Mario",ita; lat,Letteratura teatrale,,700,23547,24
+bibit001343.xml,Tutte le opere,"Tasso, Torquato",ita; lat; spa,Letteratura teatrale,,500,109657,110
+bibit000316.xml,Gli eroi d'invitta pazienza : epos storico e tragico cristiano nell'eta della,"Marchese, Annibale",ita,Letteratura teatrale,,700,46638,48
+bibit000732.xml,Tutte le opere di Ludovico Ariosto,"Ariosto, Ludovico",ita,Letteratura teatrale,,500,31397,32
+bibit000701.xml,Il sacrificio fauola pastorale di Agostino Beccari da Ferrara,"Beccari, Agostino",ita; lat,Letteratura teatrale,,500,39233,40
+bibit001126.xml,Tutte le opere,"Machiavelli, Niccolo",ita; lat,Letteratura teatrale,858.3 - MISCELLANEA ITALIANA. 1492-1542,500,28918,30
+bibit000279.xml,Nuovo corpus di sacre rappresentazioni fiorentine del Quattrocento edite e inedite tratte da manoscritti coevi o ricontrollate su di essi,,ita,Letteratura teatrale,852.2 - LETTERATURA DRAMMATICA ITALIANA.1375-1492,400,13379,14
+bibit001163.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814,700,25873,26
+bibit000731.xml,Tutte le opere di Pietro Metastasio,"Metastasio, Pietro",ita,Letteratura teatrale,,700,22024,22
+bibit000899.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita; lat; fre,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,44181,44
+bibit000027.xml,Opere minori,"Ariosto, Ludovico",ita,Letteratura teatrale,"851.3 - POESIA ITALIANA, 1492-1542",500,37396,38
+bibit001118.xml,Opere,"Foscolo, Ugo",ita; lat,Letteratura teatrale,"851.6 - Poesia italiana. Periodo del rinnovamento, 1748-1814",700,23044,24
+bibit000057.xml,Teatro,"Tasso, Torquato",ita,Letteratura teatrale,,500,54010,56
+bibit001590.xml,Commedie dei comici dell'arte,,ita; lat,Letteratura teatrale,852.5 - LETTERATURA DRAMMATICA ITALIANA. 1585-1748,600,94772,96
+bibit000338.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814,700,25822,26
+bibit001073.xml,Tutte le opere di P. Metastasio,"Metastasio, Pietro",ita,Letteratura teatrale,,700,15382,16
+bibit000570.xml,Tutte le opere di Ludovico Ariosto,"Ariosto, Ludovico",ita,Letteratura teatrale,,500,37451,38
+bibit000902.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita; lat,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,49693,50
+bibit001244.xml,Teatro del Quattrocento,,ita,Letteratura teatrale,792.0945 - Teatro italiano,400,12814,13
+bibit001048.xml,Tutte le opere di Ludovico Ariosto,"Ariosto, Ludovico",ita,Letteratura teatrale,,500,28317,29
+bibit000479.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814.,700,25689,26
+bibit001202.xml,Opere,"Metastasio, Pietro",ita,Letteratura teatrale,858.5 - MISCELLANEA ITALIANA. 1585-1748,700,25554,26
+bibit000643.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita; lat,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,45565,46
+bibit001564.xml,Commedie dei comici dell'arte,,ita; lat,Letteratura teatrale,852.5 - LETTERATURA DRAMMATICA ITALIANA. 1585-1748,600,81052,82
+bibit000819.xml,Tutte le opere di Ludovico Ariosto,"Ariosto, Ludovico",ita,Letteratura teatrale,,500,54522,55
+bibit000232.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814,700,25111,26
+bibit000984.xml,Tutte le opere di Pietro Metastasio,"Metastasio, Pietro",ita,Letteratura teatrale,,700,17329,18
+bibit001579.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,58664,59
+bibit001492.xml,Nuovo corpus di sacre rappresentazioni fiorentine del Quattrocento edite e inedite tratte da manoscritti coevi o ricontrollate su di essi,,ita; lat,Letteratura teatrale,852.2 - LETTERATURA DRAMMATICA ITALIANA.1375-1492,400,9448,10
+bibit000579.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814,700,26355,27
+bibit000292.xml,Opere,"Metastasio, Pietro",ita,Letteratura teatrale,858.5 - MISCELLANEA ITALIANA. 1585-1748,700,22458,23
+bibit000869.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,53640,54
+bibit000249.xml,Teatro del Quattrocento,,ita,Letteratura teatrale,792.0945 - Teatro italiano,400,18293,19
+bibit000407.xml,Tutte le opere di P. Metastasio,"Metastasio, Pietro",ita,Letteratura teatrale,,700,17583,18
+bibit000013.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814.,700,23551,24
+bibit000163.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita; fre,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,52909,53
+bibit000920.xml,Commedie dei comici dell'arte,,ita; lat,Letteratura teatrale,852.5 - LETTERATURA DRAMMATICA ITALIANA. 1585-1748,600,30233,31
+bibit000506.xml,Tutte le opere di P. Metastasio,"Metastasio, Pietro",ita,Letteratura teatrale,,700,16684,17
+bibit000779.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,59549,60
+bibit001054.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814,700,24552,25
+bibit000124.xml,Teatro del Quattrocento,,ita,Letteratura teatrale,792.0945 - Teatro italiano,400,29188,30
+bibit000901.xml,Tutte le opere di P. Metastasio,"Metastasio, Pietro",ita,Letteratura teatrale,,700,19468,20
+bibit000716.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814.,700,27969,29
+bibit000420.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita; lat,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,49725,50
+bibit001052.xml,Commedie dei comici dell'arte,,ita; spa,Letteratura teatrale,852.5 - LETTERATURA DRAMMATICA ITALIANA. 1585-1748,600,84329,85
+bibit001604.xml,Tutte le opere di Pietro Metastasio,"Metastasio, Pietro",ita,Letteratura teatrale,,700,24287,25
+bibit001624.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814,700,26310,27
+bibit001297.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita; lat,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,47548,48
+bibit001611.xml,Nuovo corpus di sacre rappresentazioni fiorentine del Quattrocento edite e inedite tratte da manoscritti coevi o ricontrollate su di essi,,ita; lat,Letteratura teatrale,852.2 - LETTERATURA DRAMMATICA ITALIANA. 1375-1492,400,10157,11
+bibit001478.xml,Tutte le opere di P. Metastasio,"Metastasio, Pietro",ita,Letteratura teatrale,,700,26964,27
+bibit000705.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814,700,25539,26
+bibit001010.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,42130,43
+bibit001491.xml,Commedie dei comici dell'arte,,ita,Letteratura teatrale,852.5 - LETTERATURA DRAMMATICA ITALIANA. 1585-1748,600,91647,93
+bibit000017.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814.,700,24301,25
+bibit000485.xml,Tutte le opere di Pietro Metastasio,"Metastasio, Pietro",ita,Letteratura teatrale,,700,20298,21
+bibit000556.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,41960,42
+bibit001426.xml,Teatro del Quattrocento,,ita; lat,Letteratura teatrale,792.0945 - Teatro italiano,400,19001,20
+bibit001270.xml,Opere,"Metastasio, Pietro",ita,Letteratura teatrale,858.5 - MISCELLANEA ITALIANA. 1585-1748,700,25824,26
+bibit000016.xml,Tragedie,"Alfieri, Vittorio",ita,Letteratura teatrale,852.6 - Letteratura drammatica italiana. 1748-1814.,700,25432,26
+bibit000982.xml,Carlo Goldoni : teatro,"Goldoni, Carlo",ita,Letteratura teatrale,852.6 - LETTERATURA DRAMMATICA ITALIANA. 1748-1814,700,39448,40
+bibit001116.xml,La tragedia classica dalle origini al Maffei,,ita,Letteratura teatrale,,600,33437,34
+bibit000288.xml,Opere,"Metastasio, Pietro",ita,Letteratura teatrale,858.5 - MISCELLANEA ITALIANA. 1585-1748,700,21549,22

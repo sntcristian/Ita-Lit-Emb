@@ -1,0 +1,23 @@
+Wrote 4000 chunks to data/synthetic/chunks_by_genre.csv
+Wrote 400 books to data/synthetic/books_by_genre.csv
+
+                      books  authors  centuries  chunks
+genre                                                  
+Poesia                  100      100         10    1000
+Narrativa               100       54          9    1000
+Trattati                100      100          9    1000
+Letteratura teatrale    100       29          8    1000
+
+Books per century and genre:
+genre                                  Letteratura teatrale  Narrativa  Poesia  Trattati
+century_key                                                                             
+200                                                       0          4       7         3
+300                                                       1         11      14         5
+400                                                      10         22      19        14
+500                                                      22         20      20        27
+600                                                       8          4      12         8
+600851.3 - POESIA ITALIANA. 1492-1542                     0          0       1         0
+700                                                      52          1       5        10
+800                                                       5         29      17        22
+900                                                       1          7       4         9
+__unknown__                                               1          2       1         2
