@@ -1,0 +1,14 @@
+jupyter lab
+lxml
+numpy
+pandas
+requests
+torch
+sentence-transformers
+transformers
+accelerate
+seaborn
+chonkie
+scipy
+scikit-learn
+ollama
