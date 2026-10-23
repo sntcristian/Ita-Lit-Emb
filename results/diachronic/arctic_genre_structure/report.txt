@@ -1,0 +1,268 @@
+GENRE STRUCTURE REPORT
+Generated: 2026-10-14 13:16
+Encoder: Snowflake/snowflake-arctic-embed-l-v2.0
+k: 5   intra pairs per chunk: 3   seed: 42
+
+Same-author exclusion: pairs and neighbours are always formed by texts of different authors.
+Missing authors are assigned to a single author, __unknown__.
+
+Definitions
+  Delta     mean cosine similarity of the genre's intra-genre pairs minus mean cosine similarity
+            of its inter-genre pairs. Intra pairs: up to N random same-genre partners per chunk.
+            Inter pairs: one random partner per chunk in each other genre; a genre's inter pairs
+            are those where it appears on either side.
+  R       same-genre pairs less similar than the median between-genre pair / all same-genre pairs
+  Dispersion  mean distance from the genre centre / mean distance of all period fragments from the period centre
+  Openness  share of a fragment's k nearest neighbours belonging to other genres, averaged per genre;
+            random baseline = share expected if neighbours were drawn at random among other-author fragments
+  Similarity = cosine; distance = 1 - cosine. Pairs and neighbours always by different authors.
+
+========================================================================================
+PERIOD: chunks_300_400   (file: chunks_300_400.csv)
+Centuries in data: 300, 400
+Fragments: 1020   Books: 108   Authors: 54
+========================================================================================
+
+0. Composition
+
+                      fragments  books  authors  anonymous books                                                                                                                 languages
+genre                                                                                                                                                                                     
+Letteratura teatrale        238     27        5               23                                                       ita 106, ita; lat 75, lat 20, codice; lat 20, codice 10, ita; grc 7
+Narrativa                   259     27       17                4                                         ita; lat 100, ita 60, lat 59, codice 10, ita; fre 10, codice; lat 10, lat; ita 10
+Poesia                      265     27       27                1  ita; lat 90, ita 90, lat 25, ita; lat; occ 10, ita; lat; gre 10, ita; lat; fre 10, ita; fre 10, fra 10, ita; lat; eng 10
+Trattati                    258     27       22                2                            ita 96, lat 76, lat; gre 26, ita; lat; gre 20, ita; lat 20, ita; fra; lat; occ 10, lat; grc 10
+
+1. Intra-genre vs inter-genre similarity (delta = mean intra sim - mean inter sim)
+
+                      intra pairs  inter pairs  mean intra sim  mean inter sim  delta
+genre                                                                                
+Letteratura teatrale          714         1496           0.497           0.462  0.035
+Narrativa                     777         1538           0.478           0.468  0.009
+Poesia                        795         1550           0.562           0.482  0.080
+Trattati                      774         1536           0.435           0.431  0.004
+
+2. Distant relatives
+
+Median between-genre similarity: 0.461  (over 370268 pairs)
+                      same-genre pairs  median within sim     R
+genre                                                          
+Letteratura teatrale              7752              0.503 0.293
+Narrativa                        30625              0.477 0.413
+Poesia                           33800              0.565 0.113
+Trattati                         31568              0.428 0.609
+
+3. Dispersion
+
+Mean distance of all fragments from the period centre: 0.313
+                      mean dist to genre centre  dispersion
+genre                                                      
+Letteratura teatrale                      0.285       0.911
+Narrativa                                 0.304       0.972
+Poesia                                    0.245       0.784
+Trattati                                  0.333       1.064
+
+4. Openness
+
+  k = 5
+
+                      openness  random baseline  openness / baseline
+genre                                                               
+Letteratura teatrale     0.847            0.924                0.917
+Narrativa                0.679            0.750                0.906
+Poesia                   0.121            0.742                0.163
+Trattati                 0.550            0.748                0.735
+
+  Exchange table (k = 5): rows = genre of the fragment, columns = genre of its neighbours, share of neighbours
+
+                      Letteratura teatrale  Narrativa  Poesia  Trattati
+fragment genre                                                         
+Letteratura teatrale                 0.153      0.153   0.644     0.050
+Narrativa                            0.080      0.321   0.408     0.191
+Poesia                               0.065      0.046   0.879     0.010
+Trattati                             0.046      0.316   0.189     0.450
+
+========================================================================================
+PERIOD: chunks_500_600   (file: chunks_500_600.csv)
+Centuries in data: 500, 600
+Fragments: 960   Books: 96   Authors: 70
+========================================================================================
+
+0. Composition
+
+                      fragments  books  authors  anonymous books                                                                                                                              languages
+genre                                                                                                                                                                                                  
+Letteratura teatrale        240     24       14                4                                                                       ita 160, ita; lat 50, Italiano 10, ita; spa 10, ita; lat; spa 10
+Narrativa                   240     24       22                1                                              ita 90, ita; lat 80, ita; lat; spa 30, ita; grc 10, ita; Lat 10, ita; pro 10, lat; gre 10
+Poesia                      240     24       24                1                                                                                                 ita 170, ita; lat 60, ita; lat; spa 10
+Trattati                    240     24       24                1  ita 80, ita; lat 80, ita; lat; grc 20, ita; lat; grc; spa 10, ita; lat; chi 10, codice 10, ita; lat; fre 10, lat 10, ita; lat; gre 10
+
+1. Intra-genre vs inter-genre similarity (delta = mean intra sim - mean inter sim)
+
+                      intra pairs  inter pairs  mean intra sim  mean inter sim  delta
+genre                                                                                
+Letteratura teatrale          720         1440           0.545           0.464  0.081
+Narrativa                     720         1440           0.431           0.441 -0.010
+Poesia                        720         1440           0.523           0.460  0.063
+Trattati                      720         1440           0.414           0.411  0.003
+
+2. Distant relatives
+
+Median between-genre similarity: 0.444  (over 340500 pairs)
+                      same-genre pairs  median within sim     R
+genre                                                          
+Letteratura teatrale             25900              0.547 0.052
+Narrativa                        27400              0.438 0.524
+Poesia                           27600              0.529 0.154
+Trattati                         27600              0.413 0.647
+
+3. Dispersion
+
+Mean distance of all fragments from the period centre: 0.326
+                      mean dist to genre centre  dispersion
+genre                                                      
+Letteratura teatrale                      0.255       0.784
+Narrativa                                 0.334       1.027
+Poesia                                    0.269       0.827
+Trattati                                  0.351       1.077
+
+4. Openness
+
+  k = 5
+
+                      openness  random baseline  openness / baseline
+genre                                                               
+Letteratura teatrale     0.330            0.765                0.431
+Narrativa                0.603            0.757                0.797
+Poesia                   0.440            0.756                0.582
+Trattati                 0.554            0.755                0.734
+
+  Exchange table (k = 5): rows = genre of the fragment, columns = genre of its neighbours, share of neighbours
+
+                      Letteratura teatrale  Narrativa  Poesia  Trattati
+fragment genre                                                         
+Letteratura teatrale                 0.670      0.091   0.228     0.011
+Narrativa                            0.122      0.397   0.238     0.243
+Poesia                               0.177      0.194   0.560     0.068
+Trattati                             0.047      0.334   0.173     0.446
+
+========================================================================================
+PERIOD: chunks_700_800   (file: chunks_700_800.csv)
+Centuries in data: 700, 800
+Fragments: 1280   Books: 128   Authors: 62
+========================================================================================
+
+0. Composition
+
+                      fragments  books  authors  anonymous books                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          languages
+genre                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
+Letteratura teatrale        320     32       12                4                                                                                                                                                                                                                                                                                                                                                                                               ita 230, ita; lat 30, ita; lat; fre 20, codice; lat; fre 10, codice 10, ita; fre 10, ita; lat; fr 10
+Narrativa                   320     32       13                0                                                                                                                                                                                                                                                     ita 130, ita; lat 50, ita; lat; fre 40, ita; fre; eng; lat 10, ita; fre 10, ita; lat; fre; spa 10, ita; lat; ger; gre; spa 10, ita; lat; fre; eng 10, ita; lat; fre; gre 10, lat 10, ita; lat; spa 10, ita; lat; gre 10, ita; lat; fre; grc 10
+Poesia                      320     32       23                2                                                                                                                                                                                                                                                                                                                         ita 150, ita; lat 70, ita; fre 20, codice; lat 20, ita; lat; eng 10, ita; fra; lat 10, ita; lat; fre; eng 10, ita; lat; fre; spa 10, ita; lat; fre 10, codice; fra; lat 10
+Trattati                    320     32       32                0  ita 60, ita; lat 60, ita; lat; fre 20, ita; lat; fre; grc 20, codice 10, ita; lat; fra; eng 10, ita; lat; fre; eng 10, ita; lat; fre; ger; eng; spa 10, ita; lat; eng 10, ita; lat; fre; eng; spa 10, ita; lat; fre; ger; deu 10, ita; lat; fre; eng; gre; indic; san 10, ita; lat; fre; ger; eng; grc 10, ita; lat; fra; grc 10, ita; lat; fre; gre; spa; egy; syr 10, codice; lat; fre; eng 10, ita; lat; gre 10, ita; lat; fre; ger; eng; gre 10, ita; lat; fre; ger 10, eng; ita; fra; lat 10
+
+1. Intra-genre vs inter-genre similarity (delta = mean intra sim - mean inter sim)
+
+                      intra pairs  inter pairs  mean intra sim  mean inter sim  delta
+genre                                                                                
+Letteratura teatrale          960         1920           0.556           0.416  0.141
+Narrativa                     960         1920           0.456           0.394  0.062
+Poesia                        960         1920           0.526           0.426  0.100
+Trattati                      960         1920           0.344           0.327  0.017
+
+2. Distant relatives
+
+Median between-genre similarity: 0.391  (over 604300 pairs)
+                      same-genre pairs  median within sim     R
+genre                                                          
+Letteratura teatrale             45400              0.560 0.034
+Narrativa                        39600              0.459 0.206
+Poesia                           48700              0.531 0.107
+Trattati                         49600              0.347 0.679
+
+3. Dispersion
+
+Mean distance of all fragments from the period centre: 0.357
+                      mean dist to genre centre  dispersion
+genre                                                      
+Letteratura teatrale                      0.249       0.698
+Narrativa                                 0.315       0.884
+Poesia                                    0.274       0.769
+Trattati                                  0.404       1.134
+
+4. Openness
+
+  k = 5
+
+                      openness  random baseline  openness / baseline
+genre                                                               
+Letteratura teatrale     0.247            0.768                0.321
+Narrativa                0.333            0.795                0.419
+Poesia                   0.253            0.755                0.335
+Trattati                 0.292            0.754                0.387
+
+  Exchange table (k = 5): rows = genre of the fragment, columns = genre of its neighbours, share of neighbours
+
+                      Letteratura teatrale  Narrativa  Poesia  Trattati
+fragment genre                                                         
+Letteratura teatrale                 0.753      0.021   0.221     0.006
+Narrativa                            0.039      0.667   0.242     0.052
+Poesia                               0.160      0.017   0.747     0.076
+Trattati                             0.013      0.103   0.176     0.708
+
+========================================================================================
+SUMMARY ACROSS PERIODS (rows = genres, columns = periods)
+========================================================================================
+
+mean intra sim
+
+period                chunks_300_400  chunks_500_600  chunks_700_800
+genre                                                               
+Letteratura teatrale           0.497           0.545           0.556
+Narrativa                      0.478           0.431           0.456
+Poesia                         0.562           0.523           0.526
+Trattati                       0.435           0.414           0.344
+
+mean inter sim
+
+period                chunks_300_400  chunks_500_600  chunks_700_800
+genre                                                               
+Letteratura teatrale           0.462           0.464           0.416
+Narrativa                      0.468           0.441           0.394
+Poesia                         0.482           0.460           0.426
+Trattati                       0.431           0.411           0.327
+
+delta
+
+period                chunks_300_400  chunks_500_600  chunks_700_800
+genre                                                               
+Letteratura teatrale           0.035           0.081           0.141
+Narrativa                      0.009          -0.010           0.062
+Poesia                         0.080           0.063           0.100
+Trattati                       0.004           0.003           0.017
+
+R
+
+period                chunks_300_400  chunks_500_600  chunks_700_800
+genre                                                               
+Letteratura teatrale           0.293           0.052           0.034
+Narrativa                      0.413           0.524           0.206
+Poesia                         0.113           0.154           0.107
+Trattati                       0.609           0.647           0.679
+
+dispersion
+
+period                chunks_300_400  chunks_500_600  chunks_700_800
+genre                                                               
+Letteratura teatrale           0.911           0.784           0.698
+Narrativa                      0.972           1.027           0.884
+Poesia                         0.784           0.827           0.769
+Trattati                       1.064           1.077           1.134
+
+openness k=5
+
+period                chunks_300_400  chunks_500_600  chunks_700_800
+genre                                                               
+Letteratura teatrale           0.847           0.330           0.247
+Narrativa                      0.679           0.603           0.333
+Poesia                         0.121           0.440           0.253
+Trattati                       0.550           0.554           0.292

@@ -1,0 +1,85 @@
+period,genre,measure,value
+chunks_300_400,Letteratura teatrale,mean intra sim,0.49707287549972534
+chunks_300_400,Letteratura teatrale,mean inter sim,0.4620782434940338
+chunks_300_400,Letteratura teatrale,delta,0.03499463200569153
+chunks_300_400,Narrativa,mean intra sim,0.4778483211994171
+chunks_300_400,Narrativa,mean inter sim,0.4683850109577179
+chunks_300_400,Narrativa,delta,0.009463310241699219
+chunks_300_400,Poesia,mean intra sim,0.562012255191803
+chunks_300_400,Poesia,mean inter sim,0.4817845821380615
+chunks_300_400,Poesia,delta,0.08022767305374146
+chunks_300_400,Trattati,mean intra sim,0.43470627069473267
+chunks_300_400,Trattati,mean inter sim,0.43081042170524597
+chunks_300_400,Trattati,delta,0.0038958489894866943
+chunks_300_400,Letteratura teatrale,R,0.29256965944272445
+chunks_300_400,Narrativa,R,0.41296326530612243
+chunks_300_400,Poesia,R,0.11310650887573964
+chunks_300_400,Trattati,R,0.6087810440952863
+chunks_300_400,Letteratura teatrale,dispersion,0.9110204931683876
+chunks_300_400,Narrativa,dispersion,0.9718775946400238
+chunks_300_400,Poesia,dispersion,0.7839318481785085
+chunks_300_400,Trattati,dispersion,1.0641832946925567
+chunks_300_400,Letteratura teatrale,openness k=5,0.8470588235294119
+chunks_300_400,Letteratura teatrale,openness baseline k=5,0.924075615784356
+chunks_300_400,Narrativa,openness k=5,0.6787644787644788
+chunks_300_400,Narrativa,openness baseline k=5,0.7495983179700842
+chunks_300_400,Poesia,openness k=5,0.12075471698113208
+chunks_300_400,Poesia,openness baseline k=5,0.7421806557640557
+chunks_300_400,Trattati,openness k=5,0.5503875968992248
+chunks_300_400,Trattati,openness baseline k=5,0.7483253234357761
+chunks_500_600,Letteratura teatrale,mean intra sim,0.5446000099182129
+chunks_500_600,Letteratura teatrale,mean inter sim,0.46380627155303955
+chunks_500_600,Letteratura teatrale,delta,0.08079373836517334
+chunks_500_600,Narrativa,mean intra sim,0.43106570839881897
+chunks_500_600,Narrativa,mean inter sim,0.441299170255661
+chunks_500_600,Narrativa,delta,-0.010233461856842041
+chunks_500_600,Poesia,mean intra sim,0.5234534740447998
+chunks_500_600,Poesia,mean inter sim,0.46004343032836914
+chunks_500_600,Poesia,delta,0.06341004371643066
+chunks_500_600,Trattati,mean intra sim,0.4135725200176239
+chunks_500_600,Trattati,mean inter sim,0.4106330871582031
+chunks_500_600,Trattati,delta,0.0029394328594207764
+chunks_500_600,Letteratura teatrale,R,0.051853281853281856
+chunks_500_600,Narrativa,R,0.5243065693430657
+chunks_500_600,Poesia,R,0.1542753623188406
+chunks_500_600,Trattati,R,0.6475
+chunks_500_600,Letteratura teatrale,dispersion,0.783561577872623
+chunks_500_600,Narrativa,dispersion,1.0265822787127736
+chunks_500_600,Poesia,dispersion,0.8271967877015445
+chunks_500_600,Trattati,dispersion,1.0770713244579264
+chunks_500_600,Letteratura teatrale,openness k=5,0.33
+chunks_500_600,Letteratura teatrale,openness baseline k=5,0.7654705850417969
+chunks_500_600,Narrativa,openness k=5,0.6033333333333333
+chunks_500_600,Narrativa,openness baseline k=5,0.7570264825043723
+chunks_500_600,Poesia,openness k=5,0.44000000000000006
+chunks_500_600,Poesia,openness baseline k=5,0.7556499097016399
+chunks_500_600,Trattati,openness k=5,0.5541666666666667
+chunks_500_600,Trattati,openness baseline k=5,0.7553209623332188
+chunks_700_800,Letteratura teatrale,mean intra sim,0.5563880205154419
+chunks_700_800,Letteratura teatrale,mean inter sim,0.4156132936477661
+chunks_700_800,Letteratura teatrale,delta,0.14077472686767578
+chunks_700_800,Narrativa,mean intra sim,0.4558615982532501
+chunks_700_800,Narrativa,mean inter sim,0.3940558433532715
+chunks_700_800,Narrativa,delta,0.06180575489997864
+chunks_700_800,Poesia,mean intra sim,0.5255884528160095
+chunks_700_800,Poesia,mean inter sim,0.4260615110397339
+chunks_700_800,Poesia,delta,0.09952694177627563
+chunks_700_800,Trattati,mean intra sim,0.34402620792388916
+chunks_700_800,Trattati,mean inter sim,0.32713189721107483
+chunks_700_800,Trattati,delta,0.01689431071281433
+chunks_700_800,Letteratura teatrale,R,0.03356828193832599
+chunks_700_800,Narrativa,R,0.2058080808080808
+chunks_700_800,Poesia,R,0.10698151950718686
+chunks_700_800,Trattati,R,0.6788508064516129
+chunks_700_800,Letteratura teatrale,dispersion,0.6977709148303695
+chunks_700_800,Narrativa,dispersion,0.8835596651507291
+chunks_700_800,Poesia,dispersion,0.7686856448914555
+chunks_700_800,Trattati,dispersion,1.1342761592006898
+chunks_700_800,Letteratura teatrale,openness k=5,0.246875
+chunks_700_800,Letteratura teatrale,openness baseline k=5,0.7679807664715033
+chunks_700_800,Narrativa,openness k=5,0.333125
+chunks_700_800,Narrativa,openness baseline k=5,0.7945503217308971
+chunks_700_800,Poesia,openness k=5,0.25312500000000004
+chunks_700_800,Poesia,openness baseline k=5,0.7553930965489934
+chunks_700_800,Trattati,openness k=5,0.291875
+chunks_700_800,Trattati,openness baseline k=5,0.7539522439520832

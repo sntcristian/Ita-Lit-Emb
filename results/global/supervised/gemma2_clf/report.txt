@@ -1,0 +1,106 @@
+Encoder: st (google/embeddinggemma-2) | feature dim: 768
+Data: ../data/synchronic/chunks_by_genre.csv | label: genre
+Books per class: Drama 100, Fictional 100, Poetry 100, Treatise 100
+MLP: hidden=768 dropout=0.3 lr=0.001 weight_decay=0.0001 epochs=50 batch=32 seed=42
+Monte Carlo CV: 5 random book-level splits 60/10/30, stratified by genre
+
+=== CHUNK classification (mean ± std over 5 folds) ===
+  micro accuracy  0.7365 ± 0.0263
+  macro accuracy  0.7365 ± 0.0263
+  Drama           0.8247 ± 0.0636
+  Fictional       0.6073 ± 0.0883
+  Poetry          0.7213 ± 0.0609
+  Treatise        0.7927 ± 0.1135
+
+=== BOOK classification (mean ± std over 5 folds) ===
+  micro accuracy  0.8167 ± 0.0129
+  macro accuracy  0.8167 ± 0.0129
+  Drama           0.9200 ± 0.0452
+  Fictional       0.6600 ± 0.1062
+  Poetry          0.7933 ± 0.0646
+  Treatise        0.8933 ± 0.0929
+
+=== Fold 1 | books train/val/test = 240/40/120 | best val macro acc 0.7900 @ epoch 13 ===
+  [chunk] micro 0.6983 | macro 0.6983 | Drama 0.7833, Fictional 0.6333, Poetry 0.6100, Treatise 0.7667
+    pred       Drama  Fictional  Poetry  Treatise
+    true                                         
+    Drama        235         19      42         4
+    Fictional     14        190      51        45
+    Poetry        39         39     183        39
+    Treatise       9         49      12       230
+
+  [book] micro 0.8250 | macro 0.8250 | Drama 0.9333, Fictional 0.7333, Poetry 0.7000, Treatise 0.9333
+    pred       Drama  Fictional  Poetry  Treatise
+    true                                         
+    Drama         28          2       0         0
+    Fictional      0         22       3         5
+    Poetry         3          2      21         4
+    Treatise       0          2       0        28
+
+=== Fold 2 | books train/val/test = 240/40/120 | best val macro acc 0.7925 @ epoch 3 ===
+  [chunk] micro 0.7467 | macro 0.7467 | Drama 0.7567, Fictional 0.5600, Poetry 0.7867, Treatise 0.8833
+    pred       Drama  Fictional  Poetry  Treatise
+    true                                         
+    Drama        227          7      64         2
+    Fictional     14        168      60        58
+    Poetry        14         20     236        30
+    Treatise       5         24       6       265
+
+  [book] micro 0.8250 | macro 0.8250 | Drama 0.8667, Fictional 0.6333, Poetry 0.8333, Treatise 0.9667
+    pred       Drama  Fictional  Poetry  Treatise
+    true                                         
+    Drama         26          0       4         0
+    Fictional      1         19       5         5
+    Poetry         1          1      25         3
+    Treatise       0          1       0        29
+
+=== Fold 3 | books train/val/test = 240/40/120 | best val macro acc 0.7975 @ epoch 1 ===
+  [chunk] micro 0.7533 | macro 0.7533 | Drama 0.9067, Fictional 0.6833, Poetry 0.7300, Treatise 0.6933
+    pred       Drama  Fictional  Poetry  Treatise
+    true                                         
+    Drama        272          6      21         1
+    Fictional     14        205      40        41
+    Poetry        23         51     219         7
+    Treatise      10         64      18       208
+
+  [book] micro 0.7917 | macro 0.7917 | Drama 0.9667, Fictional 0.7000, Poetry 0.7333, Treatise 0.7667
+    pred       Drama  Fictional  Poetry  Treatise
+    true                                         
+    Drama         29          0       1         0
+    Fictional      1         21       5         3
+    Poetry         1          7      22         0
+    Treatise       0          6       1        23
+
+=== Fold 4 | books train/val/test = 240/40/120 | best val macro acc 0.7750 @ epoch 2 ===
+  [chunk] micro 0.7700 | macro 0.7700 | Drama 0.8967, Fictional 0.4600, Poetry 0.7633, Treatise 0.9600
+    pred       Drama  Fictional  Poetry  Treatise
+    true                                         
+    Drama        269          3      24         4
+    Fictional     13        138      51        98
+    Poetry        50         18     229         3
+    Treatise       2          5       5       288
+
+  [book] micro 0.8167 | macro 0.8167 | Drama 0.9667, Fictional 0.4667, Poetry 0.8333, Treatise 1.0000
+    pred       Drama  Fictional  Poetry  Treatise
+    true                                         
+    Drama         29          0       1         0
+    Fictional      1         14       5        10
+    Poetry         3          2      25         0
+    Treatise       0          0       0        30
+
+=== Fold 5 | books train/val/test = 240/40/120 | best val macro acc 0.7975 @ epoch 47 ===
+  [chunk] micro 0.7142 | macro 0.7142 | Drama 0.7800, Fictional 0.7000, Poetry 0.7167, Treatise 0.6600
+    pred       Drama  Fictional  Poetry  Treatise
+    true                                         
+    Drama        234         10      52         4
+    Fictional     11        210      34        45
+    Poetry        40         28     215        17
+    Treatise       5         69      28       198
+
+  [book] micro 0.8250 | macro 0.8250 | Drama 0.8667, Fictional 0.7667, Poetry 0.8667, Treatise 0.8000
+    pred       Drama  Fictional  Poetry  Treatise
+    true                                         
+    Drama         26          0       4         0
+    Fictional      1         23       3         3
+    Poetry         2          1      26         1
+    Treatise       0          5       1        24
