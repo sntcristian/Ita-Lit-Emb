@@ -1,0 +1,155 @@
+Encoder: causal_Minerva-7B-base-v1.0 | k = 5 | folds = 5 | train/test/val = 0.6/0.1/0.3
+
+=== Fold 1 (seed 0) ===
+Books: 240 train, 40 test, 120 val
+Chunk classification
+  Letteratura teatrale     0.530
+  Narrativa                0.370
+  Poesia                   0.620
+  Trattati                 0.730
+  micro                    0.562
+  macro                    0.562
+  Confusion matrix (rows = true, columns = predicted)
+                        Letteratura teatrale  Narrativa  Poesia  Trattati
+  Letteratura teatrale                    53          6      36         5
+  Narrativa                               13         37      24        26
+  Poesia                                  19         14      62         5
+  Trattati                                12          8       7        73
+Book classification
+  Letteratura teatrale     0.800
+  Narrativa                0.600
+  Poesia                   0.800
+  Trattati                 0.900
+  micro                    0.775
+  macro                    0.775
+  Confusion matrix (rows = true, columns = predicted)
+                        Letteratura teatrale  Narrativa  Poesia  Trattati
+  Letteratura teatrale                     8          0       2         0
+  Narrativa                                0          6       1         3
+  Poesia                                   1          1       8         0
+  Trattati                                 1          0       0         9
+
+=== Fold 2 (seed 1) ===
+Books: 240 train, 40 test, 120 val
+Chunk classification
+  Letteratura teatrale     0.650
+  Narrativa                0.370
+  Poesia                   0.530
+  Trattati                 0.520
+  micro                    0.517
+  macro                    0.518
+  Confusion matrix (rows = true, columns = predicted)
+                        Letteratura teatrale  Narrativa  Poesia  Trattati
+  Letteratura teatrale                    65          4      29         2
+  Narrativa                               20         37      34         9
+  Poesia                                  14         25      53         8
+  Trattati                                13         19      16        52
+Book classification
+  Letteratura teatrale     0.900
+  Narrativa                0.600
+  Poesia                   0.700
+  Trattati                 0.700
+  micro                    0.725
+  macro                    0.725
+  Confusion matrix (rows = true, columns = predicted)
+                        Letteratura teatrale  Narrativa  Poesia  Trattati
+  Letteratura teatrale                     9          0       1         0
+  Narrativa                                0          6       4         0
+  Poesia                                   1          1       7         1
+  Trattati                                 0          1       2         7
+
+=== Fold 3 (seed 2) ===
+Books: 240 train, 40 test, 120 val
+Chunk classification
+  Letteratura teatrale     0.620
+  Narrativa                0.320
+  Poesia                   0.560
+  Trattati                 0.550
+  micro                    0.512
+  macro                    0.512
+  Confusion matrix (rows = true, columns = predicted)
+                        Letteratura teatrale  Narrativa  Poesia  Trattati
+  Letteratura teatrale                    62          3      31         4
+  Narrativa                               12         32      35        21
+  Poesia                                  35          6      56         3
+  Trattati                                10         20      15        55
+Book classification
+  Letteratura teatrale     0.800
+  Narrativa                0.300
+  Poesia                   0.800
+  Trattati                 0.600
+  micro                    0.625
+  macro                    0.625
+  Confusion matrix (rows = true, columns = predicted)
+                        Letteratura teatrale  Narrativa  Poesia  Trattati
+  Letteratura teatrale                     8          0       2         0
+  Narrativa                                1          3       4         2
+  Poesia                                   2          0       8         0
+  Trattati                                 0          2       2         6
+
+=== Fold 4 (seed 3) ===
+Books: 240 train, 40 test, 120 val
+Chunk classification
+  Letteratura teatrale     0.650
+  Narrativa                0.310
+  Poesia                   0.670
+  Trattati                 0.530
+  micro                    0.540
+  macro                    0.540
+  Confusion matrix (rows = true, columns = predicted)
+                        Letteratura teatrale  Narrativa  Poesia  Trattati
+  Letteratura teatrale                    65          0      30         5
+  Narrativa                               18         31      31        20
+  Poesia                                  21          6      67         6
+  Trattati                                18         17      12        53
+Book classification
+  Letteratura teatrale     0.600
+  Narrativa                0.200
+  Poesia                   0.900
+  Trattati                 0.800
+  micro                    0.625
+  macro                    0.625
+  Confusion matrix (rows = true, columns = predicted)
+                        Letteratura teatrale  Narrativa  Poesia  Trattati
+  Letteratura teatrale                     6          0       4         0
+  Narrativa                                2          2       4         2
+  Poesia                                   0          1       9         0
+  Trattati                                 1          1       0         8
+
+=== Fold 5 (seed 4) ===
+Books: 240 train, 40 test, 120 val
+Chunk classification
+  Letteratura teatrale     0.610
+  Narrativa                0.400
+  Poesia                   0.600
+  Trattati                 0.550
+  micro                    0.540
+  macro                    0.540
+  Confusion matrix (rows = true, columns = predicted)
+                        Letteratura teatrale  Narrativa  Poesia  Trattati
+  Letteratura teatrale                    61          5      32         2
+  Narrativa                               24         40      16        20
+  Poesia                                  24         10      60         6
+  Trattati                                10         18      17        55
+Book classification
+  Letteratura teatrale     0.700
+  Narrativa                0.500
+  Poesia                   0.700
+  Trattati                 1.000
+  micro                    0.725
+  macro                    0.725
+  Confusion matrix (rows = true, columns = predicted)
+                        Letteratura teatrale  Narrativa  Poesia  Trattati
+  Letteratura teatrale                     7          0       3         0
+  Narrativa                                1          5       1         3
+  Poesia                                   2          1       7         0
+  Trattati                                 0          0       0        10
+
+=== Summary: mean ± std over 5 folds ===
+                              chunk           book
+Letteratura teatrale  0.612 ± 0.049  0.760 ± 0.114
+Narrativa             0.354 ± 0.038  0.440 ± 0.182
+Poesia                0.596 ± 0.054  0.780 ± 0.084
+Trattati              0.576 ± 0.087  0.800 ± 0.158
+micro                 0.535 ± 0.020  0.695 ± 0.067
+macro                 0.535 ± 0.020  0.695 ± 0.067

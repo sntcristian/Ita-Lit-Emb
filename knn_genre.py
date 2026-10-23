@@ -14,7 +14,7 @@ Examples:
     python knn_genre.py chunks.csv --k 5 --encoder st --model Qwen/Qwen3-Embedding-0.6B
     python knn_genre.py chunks.csv --k 5 --encoder bert --model /models/bert-base-italian-xxl-cased
     python knn_genre.py chunks.csv --k 5 --encoder causal --model sapienzanlp/Minerva-1B-base-v1.0
-    python knn_genre.py chunks.csv --k 5 --encoder tfidf --max-features 20000
+    python knn_genre.py chunks.csv --k 5 --encoder tfidf --max-features 5000
 """
 import argparse
 from collections import Counter
@@ -211,7 +211,7 @@ def main():
                         help="Hugging Face id or local path (ignored by tfidf)")
     parser.add_argument("--enc-batch-size", type=int, default=16)
     parser.add_argument("--max-len", type=int, default=512, help="token window for bert and causal")
-    parser.add_argument("--max-features", type=int, default=20000, help="vocabulary size for tfidf")
+    parser.add_argument("--max-features", type=int, default=5000, help="vocabulary size for tfidf")
     parser.add_argument("--out-dir", help="feature cache and report folder "
                                           "(default: features/<encoder>_<model>)")
     parser.add_argument("--split", type=float, nargs=3, default=[0.6, 0.1, 0.3],
