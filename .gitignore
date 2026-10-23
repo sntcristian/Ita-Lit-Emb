@@ -2,7 +2,11 @@
 __pycache__/
 *.py[codz]
 *$py.class
-
+.ipynb_checkpoints/
+data/books.csv
+data/chunks.csv
+xmls/
+**.npz
 # C extensions
 *.so
 
