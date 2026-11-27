@@ -28,7 +28,7 @@ On Windows, you can download and process the corpus by executing `bibit_scraper.
 
 ## Perform classification experiments
 
-To train a MLP head on either sparse or dense text representations for genre or century classification, you can run:
+To train a MLP head on either sparse or dense text representations for genre classification, you can run:
 
 ```
 python train_mlp.py \
