@@ -13,7 +13,6 @@ One CSV is written per period: chunks_<start>_<end>.csv.
 import argparse
 from collections import Counter
 from pathlib import Path
-
 import numpy as np
 import pandas as pd
 
@@ -76,13 +75,13 @@ def main():
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--books-csv", type=Path, default="../data/books.csv")
     ap.add_argument("--chunks-csv", type=Path, default="../data/chunks.csv")
-    ap.add_argument("--out-dir", type=Path, default="../data/diachronic_mix/")
+    ap.add_argument("--out-dir", type=Path, default="../data/diachronic/")
     ap.add_argument("--genres", nargs="+", default=DEFAULT_GENRES)
     ap.add_argument("--periods", nargs="+", type=parse_period,
                     default=[parse_period(p) for p in DEFAULT_PERIODS],
                     help="Century ranges, inclusive (e.g. 300-400 500-600).")
     ap.add_argument("--chunks-per-book", type=int, default=10)
-    ap.add_argument("--min-chunks-per-book", type=int, default=5,
+    ap.add_argument("--min-chunks-per-book", type=int, default=10,
                     help="Discard books with fewer chunks than this.")
     ap.add_argument("--same-size-across-periods", action="store_true",
                     help="Use the smallest genre/period cell for all periods, "

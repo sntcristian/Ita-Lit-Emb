@@ -49,8 +49,8 @@ def main():
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--books-csv", type=Path, default="./data/books.csv")
     ap.add_argument("--chunks-csv", type=Path, default="./data/chunks.csv")
-    ap.add_argument("--out-csv", type=Path, default="data/synthetic/chunks_by_genre.csv")
-    ap.add_argument("--out-books-csv", type=Path, default="data/synthetic/books_by_genre.csv",
+    ap.add_argument("--out-csv", type=Path, default="data/global/chunks_by_genre.csv")
+    ap.add_argument("--out-books-csv", type=Path, default="data/global/books_by_genre.csv",
                     help="Where to save the list of selected books.")
     ap.add_argument("--genres", nargs="+", default=DEFAULT_GENRES)
     ap.add_argument("--books-per-genre", type=int, default=100)
